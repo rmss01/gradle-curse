@@ -7,10 +7,12 @@ import com.google.api.client.http.javanet.NetHttpTransport;
 
 import java.io.IOException;
 
+
+
 public class Main {
 
     public String getGreeting() {
-        return "Hello World!";
+        return gitExercises.mensaje();
     }
 
     public String getUrl() {
@@ -24,8 +26,8 @@ public class Main {
 
         HttpRequestFactory requestFactory = new NetHttpTransport().createRequestFactory();
         HttpRequest request = requestFactory.buildGetRequest(new GenericUrl(app.getUrl()));
-        String rawResponse = request.execute().parseAsString();
+        //String rawResponse = request.execute().parseAsString();
         System.out.println("\n---------\n");
-        System.out.println(rawResponse);
+        //System.out.println(rawResponse);
     }
 }
